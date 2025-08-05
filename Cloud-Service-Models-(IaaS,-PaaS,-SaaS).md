@@ -16,6 +16,171 @@ D. Power BI
 
 ---
 
+**Migration Use Case-Based MCQs**
+
+Here are **multiple-choice questions (MCQs)** specifically focused on **migration scenarios**, **cost considerations**, and **use-cases** for **PaaS, IaaS, and SaaS**:
+
+---
+
+### 🔄 **Migration Use Case-Based MCQs**
+
+---
+
+### **MCQ 1:**
+
+**You are migrating a legacy on-premises application that needs full control over the OS and network configurations. Which cloud model is the most appropriate?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. FaaS
+
+**Answer:** C. IaaS
+**Explanation:** IaaS offers control over VMs, networking, and OS, making it ideal for lift-and-shift migrations of legacy systems.
+
+---
+
+### **MCQ 2:**
+
+**You are building a new modern web application and want to minimize infrastructure management while focusing on code. Which cloud model fits best?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. On-Prem
+
+**Answer:** B. PaaS
+**Explanation:** PaaS enables quick deployment of apps with minimal infrastructure responsibility—ideal for modern development.
+
+---
+
+### **MCQ 3:**
+
+**Your company uses an on-prem email system and wants to migrate to a cloud-based solution without handling servers or upgrades. What should you choose?**
+
+A. Azure VMs
+B. Azure App Service
+C. Microsoft 365
+D. Azure Kubernetes Service
+
+**Answer:** C. Microsoft 365
+**Explanation:** SaaS like Microsoft 365 provides ready-to-use apps without infrastructure management.
+
+---
+
+### **MCQ 4:**
+
+**You’re migrating a database application that requires custom patches and OS configurations. What’s the most suitable model?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. Serverless
+
+**Answer:** C. IaaS
+**Explanation:** IaaS gives you root access to apply OS-level and DB-level custom configurations.
+
+---
+
+### 💰 **Cost Consideration MCQs**
+
+---
+
+### **MCQ 5:**
+
+**Which cloud model typically has the **highest total cost of ownership (TCO)** due to more customer responsibilities like patching, scaling, and OS updates?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. FaaS
+
+**Answer:** C. IaaS
+**Explanation:** IaaS often incurs higher operational and maintenance costs because users manage VMs, OS, and middleware.
+
+---
+
+### **MCQ 6:**
+
+**Which cloud model generally offers the **lowest cost** for a team looking to use a CRM tool with no development or customization needs?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. Hybrid Cloud
+
+**Answer:** A. SaaS
+**Explanation:** SaaS is most cost-effective when using standardized business applications like CRM.
+
+---
+
+### **MCQ 7:**
+
+**You're considering migrating to PaaS for a web app. Which of the following cost benefits is most likely?**
+
+A. You pay only for storage
+B. You reduce cost by offloading patching, scaling, and updates to the provider
+C. You reduce license costs by using open-source OS
+D. You avoid all vendor lock-in
+
+**Answer:** B. You reduce cost by offloading patching, scaling, and updates to the provider
+**Explanation:** PaaS reduces operational costs through provider-managed infrastructure and automation.
+
+---
+
+### **MCQ 8:**
+
+**Which cloud model offers a predictable monthly cost and minimal maintenance for widely-used applications like email, document editing, or video conferencing?**
+
+A. SaaS
+B. IaaS
+C. PaaS
+D. Bare Metal Cloud
+
+**Answer:** A. SaaS
+**Explanation:** SaaS services are usually subscription-based with predictable costs and zero maintenance.
+
+---
+
+### 🌐 **Use Case Alignment MCQs**
+
+---
+
+### **MCQ 9:**
+
+**Which model is most appropriate for a short-term Proof of Concept (PoC) that needs quick deployment and rollback capabilities?**
+
+A. SaaS
+B. IaaS
+C. PaaS
+D. Colocation
+
+**Answer:** C. PaaS
+**Explanation:** PaaS enables fast deployments and teardown, ideal for PoCs.
+
+---
+
+### **MCQ 10:**
+
+**Which model is **least suitable** if your team needs full control over data sovereignty, compliance, and custom integrations?**
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. Hybrid Cloud
+
+**Answer:** A. SaaS
+**Explanation:** SaaS limits control over data residency and platform-level configurations.
+
+---
+
+Would you like me to convert these into a printable quiz (PDF), interactive HTML quiz, or importable SCORM file for LMS platforms?
+
+
+
+
+
+
 ### **MCQ 2:**
 
 **In which cloud model is the cloud provider responsible for managing everything from networking, storage, servers, runtime, to application logic?**
